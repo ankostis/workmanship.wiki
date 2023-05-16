@@ -1,2 +1,3 @@
 - [ ] Use `curses-menu` for main menu (and/or use a `curses.subpad()` for long text).
 - [ ] Announce project in workman-layout/Workman#11.
+- [ ] Store user-selections with platformdirs/platformdirs.
