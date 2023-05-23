@@ -5,5 +5,6 @@
 - [ ] Store user-selections with `platformdirs`.
 - [ ]  Allow extension with user-yaml
 - [ ] Print key layout (with user-yaml, above, users can see their exact keyboard).
-- [ ] Store past scores
+- [ ] Store past scores in each lesson
+  - [ ] plot trends
 - [ ] Store past typing games, to replay them as "demo".
