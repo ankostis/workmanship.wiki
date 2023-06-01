@@ -9,3 +9,4 @@
   - [ ] plot trends
 - [ ] Remember visited lessons per layout.
 - [ ] Store past typing games, to replay them as "demo".
+- [ ] Generate n-grams from corpus.
